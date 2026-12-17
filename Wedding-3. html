@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Wedding Invitation</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fffaf3;
+    color: #593c32;
+    text-align: center;
+}
+header {
+    min-height: 520px;
+    padding: 55px 15px;
+    color: white;
+    background:
+      linear-gradient(#442b2b88,#442b2b99),
+      url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1200")
+      center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+header h1 {
+    font-size: clamp(38px,8vw,65px);
+    margin: 15px;
+}
+header p {
+    font-size: 20px;
+}
+nav {
+    background: #713e36;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+section {
+    padding: 55px 18px;
+}
+h2 {
+    color: #9a5d4c;
+    font-size: 30px;
+}
+.names {
+    font-size: 32px;
+    color: #a36c40;
+}
+.card {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e8d5c3;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000010;
+}
+.events {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+    max-width: 900px;
+    margin: auto;
+}
+.event {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    border-bottom: 5px solid #bd8b62;
+}
+.event span {
+    font-size: 40px;
+}
+#countdown {
+    font-size: 27px;
+    color: #a05c45;
+    font-weight: bold;
+    margin: 20px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #c8a58a;
+    border-radius: 8px;
+    font-size: 16px;
+}
+button {
+    background: #914f40;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background: #67372e;
+}
+#response, #wishes {
+    margin-top: 15px;
+    color: #27734b;
+    font-weight: bold;
+}
+footer {
+    background: #713e36;
+    color: white;
+    padding: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <p>💍 Together With Our Families 💍</p>
+    <h1>We Are Getting Married!</h1>
+    <div class="names">Aarav & Ananya</div>
+    <p>Two Hearts • One Beautiful Journey</p>
+    <p>December 25, 2027</p>
+    <a href="#invitation">
+        <button>Open Invitation ❤️</button>
+    </a>
+</header>
+
+<nav>
+    <a href="#invitation">Home</a>
+    <a href="#events">Events</a>
+    <a href="#venue">Venue</a>
+    <a href="#rsvp">RSVP</a>
+</nav>
+
+<section id="invitation">
+    <h2>💌 Wedding Invitation</h2>
+    <div class="card">
+        <p>With the blessings of our families,</p>
+        <h2 class="names">Aarav & Ananya</h2>
+        <p>Request the pleasure of your company</p>
+        <p>as we celebrate our wedding.</p>
+        <h3>25 December 2027</h3>
+        <p>Your presence will make our day special! ❤️</p>
+    </div>
+</section>
+
+<section>
+    <h2>⏳ Countdown to Our Wedding</h2>
+    <div class="card">
+        <div id="countdown">Loading...</div>
+        <p>Days • Hours • Minutes • Seconds</p>
+    </div>
+</section>
+
+<section id="events">
+    <h2>🌸 Wedding Celebrations</h2>
+    <div class="events">
+
+        <div class="event">
+            <span>🌼</span>
+            <h2>Haldi</h2>
+            <p>23 December 2027</p>
+            <p>10:00 AM</p>
+        </div>
+
+        <div class="event">
+            <span>🌿</span>
+            <h2>Mehendi</h2>
+            <p>24 December 2027</p>
+            <p>4:00 PM</p>
+        </div>
+
+        <div class="event">
+            <span>💍</span>
+            <h2>Wedding</h2>
+            <p>25 December 2027</p>
+            <p>9:00 AM</p>
+        </div>
+
+        <div class="event">
+            <span>🎉</span>
+            <h2>Reception</h2>
+            <p>25 December 2027</p>
+            <p>7:00 PM</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="venue">
+    <h2>📍 Wedding Venue</h2>
+    <div class="card">
+        <h3>Royal Celebration Function Hall</h3>
+        <p>Hyderabad, Telangana</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Hyderabad"
+           target="_blank">
+            <button>Get Directions 🗺️</button>
+        </a>
+    </div>
+</section>
+
+<section id="rsvp">
+    <h2>💌 RSVP – Join Our Celebration</h2>
+    <div class="card">
+        <form id="rsvpForm">
+            <input id="guest" placeholder="Your Name" required>
+
+            <input id="phone" type="tel"
+                   placeholder="Mobile Number"
+                   pattern="[0-9]{10}" required>
+
+            <select id="attendance" required>
+                <option value="">Will you attend?</option>
+                <option value="Yes">Yes, I will attend</option>
+                <option value="No">Sorry, I cannot attend</option>
+            </select>
+
+            <select id="people">
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+            </select>
+
+            <textarea id="message"
+                      placeholder="Send your wishes..."
+                      rows="3"></textarea>
+
+            <button type="submit">Submit RSVP ❤️</button>
+        </form>
+
+        <div id="response"></div>
+    </div>
+</section>
+
+<section>
+    <h2>💖 Wedding Wishes</h2>
+    <div class="card">
+        <input id="wishName" placeholder="Your Name">
+        <textarea id="wishText" placeholder="Write your wishes..."></textarea>
+        <button onclick="addWish()">Send Wishes</button>
+        <div id="wishes"></div>
+    </div>
+</section>
+
+<footer>
+    <h2 style="color:white">Aarav & Ananya ❤️</h2>
+    <p>Thank you for being part of our special day!</p>
+    <p>Made with Love 💕</p>
+</footer>
+
+<script>
+
+// Wedding countdown
+const weddingDate = new Date("December 25, 2027 09:00:00").getTime();
+
+function updateCountdown() {
+    const now = Date.now();
+    const difference = weddingDate - now;
+    const output = document.getElementById("countdown");
+
+    if (difference <= 0) {
+        output.innerHTML = "🎉 The Wedding Day is Here!";
+        return;
+    }
+
+    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((difference / (1000 * 60)) % 60);
+    const seconds = Math.floor((difference / 1000) % 60);
+
+    output.innerHTML =
+        days + " Days<br>" +
+        hours + " Hours " +
+        minutes + " Minutes " +
+        seconds + " Seconds";
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// RSVP form
+document.getElementById("rsvpForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("guest").value;
+    const attendance = document.getElementById("attendance").value;
+
+    document.getElementById("response").innerHTML =
+        "Thank you, " + name + "! Your response: " + attendance + " ❤️";
+
+    this.reset();
+});
+
+// Wedding wishes
+function addWish() {
+    const name = document.getElementById("wishName").value.trim();
+    const wish = document.getElementById("wishText").value.trim();
+
+    if (!name || !wish) {
+        alert("Please enter your name and wishes!");
+        return;
+    }
+
+    const item = document.createElement("p");
+    item.textContent = "💖 " + name + ": " + wish;
+
+    document.getElementById("wishes").appendChild(item);
+
+    document.getElementById("wishName").value = "";
+    document.getElementById("wishText").value = "";
+}
+</script>
+
+</body>
+</html>
